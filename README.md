@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="https://git-wrapped.com/api/github/wrapped-card?username=kep1nZip&theme=2)](https://git-wrapped.com/profiles/kep1nZip?theme=2)" width="100%"/>
 <img src="new-github-banner-kep1nzip.png" alt="Kevin — kep1nZip" width="100%" />
 
 <br/>
