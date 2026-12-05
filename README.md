@@ -95,7 +95,7 @@ public class Kevin {
 <br/><br/>
 
 <br/><br/>
-<img src="https://git-wrapped.com/api/github/wrapped-card?username=kep1nZip&theme=2)](https://git-wrapped.com/profiles/kep1nZip?theme=2)" width="70%"/>
+<img src="https://git-wrapped.com/api/github/wrapped-card?username=kep1nZip&theme=2)](https://git-wrapped.com/profiles/kep1nZip?theme=2)" width="100%"/>
 <br/><br/>
 
 <sub>🌹 <i>"rather be a quiet success than a loud illusion."</i></sub>
