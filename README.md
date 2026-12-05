@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://git-wrapped.com/api/github/wrapped-card?username=kep1nZip&theme=2)](https://git-wrapped.com/profiles/kep1nZip?theme=2)" width="100%"/>
 <img src="new-github-banner-kep1nzip.png" alt="Kevin — kep1nZip" width="100%" />
 
 <br/>
@@ -92,9 +91,11 @@ public class Kevin {
 <a href="mailto:johaneskevina@gmail.com"><img src="https://img.shields.io/badge/Email-FDA4AF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=kep1nZip&label=Profile%20Views&color=F43F5E&style=for-the-badge" alt="profile views" />
+<br/><br/>
 
+<br/><br/>
+<img src="https://git-wrapped.com/api/github/wrapped-card?username=kep1nZip&theme=2)](https://git-wrapped.com/profiles/kep1nZip?theme=2)" width="100%"/>
 <br/><br/>
 
 <sub>🌹 <i>"rather be a quiet success than a loud illusion."</i></sub>
